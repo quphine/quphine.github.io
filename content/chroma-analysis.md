@@ -7,8 +7,7 @@ tags:
 ---
 
 Chroma refers to the different classes or 'colors' of notes that the human ears deem similar when heard, despite them being spaced by a non-linear frequency range. Any pitch is characterized by two fundamental components, namely chroma and tone height. 
-C4, for example refers to a tone height of 4 (the number of octaves it is high w.r.t to the base octave) and the chroma C. Therefore the set $\{\text{C0, C1, C2, C3..}\}$
-belong to the same chroma. 
+C4, for example refers to a tone height of 4 (the number of octaves it is high w.r.t to the base octave) and the chroma C. Therefore the set $\{\text{C0, C1, C2, C3..}\}$ belong to the same chroma. 
 ## Prerequisites
 Before the construction of a chromagram, we will have to define a list of thresholds. Pitch is a fairly subjective component, specific to human ears, for an objective analysis, we define (from MIDI's definition of pitch numbers),
 $$

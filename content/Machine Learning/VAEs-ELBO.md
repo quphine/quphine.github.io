@@ -10,7 +10,7 @@ date: 2026-09-15
 The following section describes the training process of a generic  Variational Autoencoder (VAE)
 - Fix a prior (The assumed distribution usually $\mathcal{N}(0,1)$)
 
-- We begin by taking the input ($x_{LR})$ and passing it into the decoder ($f_{\phi})$
+- We begin by taking the input ($x_{LR})$ and passing it into the encoder ($f_{\phi})$
 
   $$
   x\xrightarrow{f_{\phi}}\left(\mu(x),\sigma^{2}(x)\right)=q_{\phi}(z|x)
