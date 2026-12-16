@@ -5,7 +5,6 @@ tags:
   - "#signal-processing"
   - "#music-analysis"
 ---
-
 Chroma refers to the different classes or 'colors' of notes that the human ears deem similar when heard, despite them being spaced by a non-linear frequency range. Any pitch is characterized by two fundamental components, namely chroma and tone height. 
 C4, for example refers to a tone height of 4 (the number of octaves it is high w.r.t to the base octave) and the chroma C. Therefore the set $\{\text{C0, C1, C2, C3..}\}$ belong to the same chroma. 
 ## Prerequisites

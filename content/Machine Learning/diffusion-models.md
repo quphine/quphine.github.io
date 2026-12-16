@@ -2,6 +2,7 @@
 title: Denoising Diffusion Probabilistic Models
 tags:
   - probabilistic-DL
+  - probabilistic-machines
 date: 2026-10-25
 ---
 ## Introduction
@@ -155,7 +156,7 @@ $$
 Substituting (12) in (10) we obtain $(\hat{x}_{t-1})_\theta$ as $\tilde{\mu}$ is a function of $x_0$ and $x_t$. It is important to remember that the substitution will result in an approximation rather than an exact result. This process is iterative, we repeat this for $T$ steps to obtain back an image similar to the original image in the final step. 
 
 ---
-### Intuition
+## Intuition
 Consider the MNIST dataset which comprises of images of handwritten digits (0-9). If our problem was to build a diffusion model that generates images of the digit 7, then we would do the following
 - Fix the number of timesteps ($T$) and the corresponding Noise schedule (This can be linear, sinusoidal, exponential etc.)
 - Obtain the training dataset by using the closed form expression that relates $x_{0}$ and $x_{t}$. ($x_{0}$ is our original training image, $x_{t}$ is the noisy image at the $t^{th}$ step). Also we only consider images of 7.
@@ -164,5 +165,4 @@ Consider the MNIST dataset which comprises of images of handwritten digits (0-9)
 - Now give our trained model white noise $\mathcal{N}(0,I)$. Because it is trained with $T$ timesteps and a specific set of noise schedule, it utilizes the same to predict the noise at each stage and consequently get a closer estimate of a potential form of $x_{0}$. Also we cannot stop with a single estimation of $x_{0}$ as it is extremely noisy. It has to be repeatedly denoised so as to obtain a meaningful image. 
 - Also for an image, all the above mentioned equations must be vectorized (The above derivation is for scalars)
 
-##### References
 [^1]: Ho, J., Jain, A., & Abbeel, P. (2020). Denoising Diffusion Probabilistic Models. Advances in Neural Information Processing Systems (NeurIPS), 33, 6840–6851

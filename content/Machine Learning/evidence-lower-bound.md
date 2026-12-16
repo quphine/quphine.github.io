@@ -1,11 +1,10 @@
 ---
-title: 'VAEs and Evidence Lower Bound'
+title: Evidence Lower Bound
 tags:
   - probabilistic-DL
   - loss-function
 date: 2026-09-15
 ---
-
 ## Training
 The following section describes the training process of a generic  Variational Autoencoder (VAE)
 - Fix a prior (The assumed distribution usually $\mathcal{N}(0,1)$)

@@ -5,7 +5,6 @@ tags:
   - integrals
   - laplace-transform
 ---
-
 $$
 \begin{aligned}
 I
