@@ -66,7 +66,7 @@ If we look at this from the loss function point of view, the second term (the [[
 
 Therefore, it is correct for us to conclude that the encoder-decoder pair is penalised in a way that $g_{\phi}$ tends to produce $q_{\phi}(z\,|\,x_{i}, y_{ik})$, that are inside the bell curve $p(z)$. 
 
-### The Intractability Of $p_{\theta}(y_{ik}\,|\,x_{i})$
+### The Intractability Problem
 One might think it is possible to directly calculate $p_{\theta}(y_{ik}\,|\,x_{i})$ without needing to involve the inequality. A valid thought might be,
 
 >Given the integral expression in equation 2, we can approximate $p_{\theta}(y_{ik}\,|\,x_{i})$ by repeatedly sampling multiple $z$ from $p(z)$. This will reveal a histogram (With the frequency of occurrence in the y axis and the value of $y_{ik}$ in the x axis provided it is one dimensional) which when normalised with the number of samples times the bin width yields $p_{\theta}(y_{ik}\,|\,x_{i})$.
