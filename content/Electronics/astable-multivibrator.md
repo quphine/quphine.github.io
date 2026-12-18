@@ -42,7 +42,7 @@ Throughout this report the saturation voltages are taken as $\pm V_{sat} = \pm 1
 ### Circuit and threshold voltages
 The astable multivibrator is built from one Op-Amp, a timing network $R$–$C$ connected between the output and the inverting input, and a resistive divider $R_1$–$R_2$ that feeds a fraction of the output back to the non-inverting input (Fig. 1).
 
-![Figure 1: Astable multivibrator (square wave generator) using an Op-Amp.](./assets/astable-multivibrator.png)
+![Figure 1: Astable multivibrator (square wave generator) using an Op-Amp.](../assets/astable-multivibrator.png)
 
 *Figure 1: Astable multivibrator (square wave generator) using an Op-Amp.*
 
@@ -91,7 +91,7 @@ $$
 
 The capacitor charges, approaching $+10$ V, but when it crosses $5$ V, $V_- = 5$ V $= V_+$, the threshold is met and the output is inverted to $-10$ V. (This first rise from $0$ to $\beta V_{sat}$ takes $t_0 = RC \ln \frac{1}{1-\beta} = RC \ln 2$, which is shorter than all later half-cycles and appears as the shorter first pulse in Fig. 2.) The capacitor now discharges towards $-10$ V while $V_+ = -5$ V; $V_-$ stays at $5$ V initially as the capacitor voltage cannot change instantaneously. Again, the capacitor reaches $V_{LT} = -5$ V and that is when the swap happens again. This repeats multiple times and that is the working of the Astable multivibrator circuit.
 
-![Figure 2: Output voltage Vo (square wave) and capacitor voltage vC of the astable multivibrator for β = 1/2 (time axis in units of RC).](assets/astable-waveforms.svg)
+![Figure 2: Output voltage Vo (square wave) and capacitor voltage vC of the astable multivibrator for β = 1/2 (time axis in units of RC).](../assets/astable-waveforms.svg)
 
 *Figure 2: Output voltage $V_o$ (square wave) and capacitor voltage $v_C$ of the astable multivibrator for $\beta = \frac{1}{2}$ (time axis in units of $RC$).*
 
