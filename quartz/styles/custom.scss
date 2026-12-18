@@ -1087,3 +1087,14 @@ header .search {
     --highlight: rgba(255, 138, 61, 0.12) !important;
     --textHighlight: rgba(255, 138, 61, 0.35) !important;
 }
+
+article img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Optional: centers the italic caption paragraph right below an image */
+article p:has(> img)+p em:only-child {
+    display: block;
+    text-align: center;
+}
